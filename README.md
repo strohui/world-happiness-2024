@@ -31,4 +31,8 @@ python src/charts.py
 3. [arrays.py](src/arrays.py) отбирает баллы выше среднего и выводит первые три пары границ.
 4. [charts.py](src/charts.py) строит [линию по Финляндии](charts/finland.png), [столбцы по регионам](charts/regions.png), [гистограмму](charts/hist.png) и [точечную диаграмму](charts/support.png).
 
-[Пять выводов и ограничение данных](report.md) · [Дашборд DataLens](dashboard/)
+## Дашборд
+
+[Открыть в Yandex DataLens](https://datalens.yandex/h14g5wmp6khiz?_share_link=public). Фильтры «Регион» и «Страна» изменяют выборку стран. На круговой диаграмме размер сектора зависит от числа стран в регионе. В таблице показаны балл, ширина доверительного интервала и разница между 10 и баллом страны.
+
+[Пять выводов и ограничение данных](report.md) · [Ссылка на дашборд](dashboard/LINK.txt)
